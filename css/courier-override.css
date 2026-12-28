@@ -29,14 +29,13 @@ html, body, #mount, #app, .content, .post, .page, .markdown-body {
     "PingFang SC",
     /* Linux/跨平台中文 */
     "Noto Sans CJK SC", "Hiragino Sans GB", "WenQuanYi Micro Hei",
-    /* 系统 UI 无衬线与常见西文字体 */ 
+    /* 系统 UI 无衬线与常见西文字体 */
     system-ui, -apple-system, "Segoe UI", "Roboto", "Ubuntu", "Cantarell", "Noto Sans",
     /* Emoji（防豆腐块） */
     "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji",
     /* 兜底 */
     sans-serif !important;
-  font-weight: 
-  	600 !important;  /* 400=Regular，500=Medium，700=Bold */
+  font-weight: 600 !important;  /* 400=Regular，500=Medium，700=Bold */
 }
 
 /* 代码块维持等宽 */

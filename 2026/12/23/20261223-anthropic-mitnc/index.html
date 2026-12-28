@@ -22,7 +22,7 @@
     <meta name="description" content="从 Anthropic 对外部 AI 研究能力的限制出发，探讨安全治理、技术垄断、地缘政治及开源社区以 MITNC-1.0 发起的反击。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="安全、垄断与反击：当 Anthropic 开始限制 AI 研究">
-<meta property="og:url" content="https://15926.tech/2026/12/23/20261223-anthropic-mitnc/">
+<meta property="og:url" content="https://15926.tech/2026/12/23/20261223-anthropic-mitnc/index.html">
 <meta property="og:site_name" content="Caleb&#39;s Blog">
 <meta property="og:description" content="从 Anthropic 对外部 AI 研究能力的限制出发，探讨安全治理、技术垄断、地缘政治及开源社区以 MITNC-1.0 发起的反击。">
 <meta property="og:locale" content="zh_CN">
@@ -31,9 +31,9 @@
 <meta property="article:modified_time" content="2026-12-23T15:04:53.000Z">
 <meta property="article:author" content="Caleb">
 <meta property="article:tag" content="AI">
-<meta property="article:tag" content="开源">
 <meta property="article:tag" content="Anthropic">
 <meta property="article:tag" content="MITNC">
+<meta property="article:tag" content="开源">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://15926.tech/img/cover-tech-human.webp">
   
@@ -79,7 +79,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"15926.tech","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"15926.tech","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml?v=40202e19a532","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -92,8 +92,6 @@
 
 
   
-<link rel="canonical" href="https://15926.tech/2026/12/23/20261223-anthropic-mitnc/">
-<link rel="license" href="https://15926.tech/license/">
 <meta name="generator" content="Hexo 8.0.0"></head>
 
 
@@ -317,13 +315,15 @@
             
             
               <div class="markdown-body">
-<p>2026 年 12 月 18 日，Anthropic 发布了一篇题为《Expanding our safeguards on AI research》的公告，宣布将进一步限制 Claude 在人工智能研究领域的能力。</p>
+                
+                <p>2026 年 12 月 18 日，Anthropic 发布了一篇题为《Expanding our safeguards on AI research》的公告，宣布将进一步限制 Claude 在人工智能研究领域的能力。</p>
 <p>随后，GitHub 上出现了一份颇具讽刺意味的许可证：<strong>MIT + NO CLAUDE License（MITNC-1.0）</strong>。</p>
 <p>它保留了 MIT 协议的宽松授权框架，却将 Anthropic 及其关联方排除在授权范围之外。</p>
 <p>短短几天，这份只有 README 和 LICENSE 的仓库便获得了超过两万颗 Star，大量开发者开始修改自己的项目许可证。</p>
 <p>我也参与了这次行动，将自己拥有版权的几个公开项目以及这个 Blog 的原创内容迁移至 MITNC-1.0。</p>
 <p>不过，相比这场声势浩大的社区抵制，我更感兴趣的是事件背后所反映的问题：当人工智能发展到足以参与下一代人工智能研发的阶段时，究竟谁有权决定其他人能研究什么？</p>
-<h2 id="一、Anthropic-做了什么"><a href="#一、Anthropic-做了什么" class="headerlink" title="一、Anthropic 做了什么？"></a>一、Anthropic 做了什么？</h2>
+<h2 id="一、Anthropic-做了什么"><a href="#%E4%B8%80%E3%80%81Anthropic-%E5%81%9A%E4%BA%86%E4%BB%80%E4%B9%88" class="headerlink" title="一、Anthropic 做了什么？"></a>一、Anthropic 做了什么？</h2>
+
 <p>根据 Anthropic 的官方公告，从下一代 Opus 模型开始，Claude 将限制用户开展大语言模型预训练研究，涉及：</p>
 <ul>
 <li>预训练数据</li>
@@ -338,8 +338,7 @@
 <p>这件事的重要性甚至超过了拒绝回答本身。</p>
 <p>作为一个经常使用 AI 辅助技术研究与开发的人，我可以接受工具存在能力限制，也可以接受明确告知的内容限制。但是，当工具供应商主动改变工具的能力表现，却未向使用者充分披露时，研究人员很难判断一次失败究竟来源于自己的技术路线、模型的真实能力，还是供应商人为施加的限制。</p>
 <p>对于需要反复实验、验证和排除变量的技术工作，这会直接破坏研究过程的可靠性。</p>
-<h2 id="二、AI-安全背后的技术逻辑"><a href="#二、AI-安全背后的技术逻辑" class="headerlink" title="二、AI 安全背后的技术逻辑"></a>二、AI 安全背后的技术逻辑</h2>
-<p>客观评价，Anthropic 的安全顾虑并非毫无依据。</p>
+<h2 id="二、AI-安全背后的技术逻辑"><a href="#二、AI-安全背后的技术逻辑" class="headerlink" title="二、AI 安全背后的技术逻辑"></a>二、AI 安全背后的技术逻辑</h2><p>客观评价，Anthropic 的安全顾虑并非毫无依据。</p>
 <p>目前人工智能能力增长主要依赖两个方向：增加计算资源，以及提高算法效率。</p>
 <p>Anthropic 特别关注后者，将能够有效降低模型训练计算成本的算法改进称为 Compute Multipliers，即算力效率乘数。</p>
 <p>举一个理想化的例子，如果某项技术能够使训练相同能力的模型所需算力减半，而三项彼此独立的优化均能实现这一效果，那么组合应用后的计算需求就会降至原来的八分之一。</p>
@@ -353,7 +352,8 @@
 <p>Anthropic 还披露了延后部分内部训练计划、测试内部研究等待期以及引入外部安全评估等措施，并表示支持对包括自身在内的前沿模型开发商实施统一监管。</p>
 <p>因此，将其全部行为直接归结为商业阴谋，显然过于简单。</p>
 <p>但承认安全风险的存在，与接受一家商业公司单方面分配研究权力，是两回事。</p>
-<h2 id="三、安全是否正在成为技术垄断的新理由"><a href="#三、安全是否正在成为技术垄断的新理由" class="headerlink" title="三、安全是否正在成为技术垄断的新理由？"></a>三、安全是否正在成为技术垄断的新理由？</h2>
+<h2 id="三、安全是否正在成为技术垄断的新理由"><a href="#%E4%B8%89%E3%80%81%E5%AE%89%E5%85%A8%E6%98%AF%E5%90%A6%E6%AD%A3%E5%9C%A8%E6%88%90%E4%B8%BA%E6%8A%80%E6%9C%AF%E5%9E%84%E6%96%AD%E7%9A%84%E6%96%B0%E7%90%86%E7%94%B1" class="headerlink" title="三、安全是否正在成为技术垄断的新理由？"></a>三、安全是否正在成为技术垄断的新理由？</h2>
+
 <p>回顾过去几十年的计算机产业发展，领先企业构建技术壁垒的方式一直在变化。</p>
 <p>早期的壁垒是硬件生产能力，后来是专利、操作系统、软件生态、云计算基础设施和数据资源。</p>
 <p>到了 AI 时代，新的技术壁垒正在形成：<strong>对研发工具本身的控制权。</strong></p>
@@ -367,8 +367,7 @@
 <p><strong>当商业利益与安全目标高度一致时，我们尤其需要审视安全政策的制定机制、适用范围以及监督方式。</strong></p>
 <p>一家企业没有充分理由仅仅因为自身宣称重视安全，就自动获得比其他研究机构更高的研究权限。</p>
 <p>安全治理需要公开的标准、独立的监督机制和相对一致的规则。否则，安全政策最终很容易成为一种只有领先者才有资格解释的行业准入机制。</p>
-<h2 id="四、技术壁垒与行业发展"><a href="#四、技术壁垒与行业发展" class="headerlink" title="四、技术壁垒与行业发展"></a>四、技术壁垒与行业发展</h2>
-<p>Anthropic 的行为还反映出了 AI 产业一个更加根本的矛盾。</p>
+<h2 id="四、技术壁垒与行业发展"><a href="#四、技术壁垒与行业发展" class="headerlink" title="四、技术壁垒与行业发展"></a>四、技术壁垒与行业发展</h2><p>Anthropic 的行为还反映出了 AI 产业一个更加根本的矛盾。</p>
 <p>人工智能被广泛宣传为一种能够降低知识获取成本、降低技术门槛、推动技术普惠的工具。</p>
 <p>但当这种工具真正开始降低人工智能自身的研发门槛时，其供应商却开始主动限制这种能力。</p>
 <p>原因并不复杂。</p>
@@ -388,8 +387,7 @@
 </ul>
 <p>Claude 一家公司的限制还不足以让整个行业的发展停滞。其他闭源模型、开放权重模型以及独立研发体系仍然存在。</p>
 <p>但如果这种模式成为行业共识，其影响将远远超出一家公司的产品策略。</p>
-<h2 id="五、地缘政治与技术阵营化"><a href="#五、地缘政治与技术阵营化" class="headerlink" title="五、地缘政治与技术阵营化"></a>五、地缘政治与技术阵营化</h2>
-<p>Anthropic 在此次公告中也明确表达了阻止中国缩小 AI 技术发展差距的意图。</p>
+<h2 id="五、地缘政治与技术阵营化"><a href="#五、地缘政治与技术阵营化" class="headerlink" title="五、地缘政治与技术阵营化"></a>五、地缘政治与技术阵营化</h2><p>Anthropic 在此次公告中也明确表达了阻止中国缩小 AI 技术发展差距的意图。</p>
 <p>这一表述使得事件同时具有了地缘政治色彩。</p>
 <p>长期以来，以美国为核心的技术管制体系更加侧重于先进芯片及相关生产设备。然而，随着 AI 开始直接参与科研，具有研发能力的模型本身，也逐渐被视为一种需要控制的战略资源。</p>
 <p>这意味着技术管制正在从限制生产资料，延伸至限制知识生产工具。</p>
@@ -397,7 +395,8 @@
 <p>不过，此次政策默认面向全部用户，受到影响的也包括美国和其他国家的独立开发者、高校以及初创企业。</p>
 <p>这也解释了为什么反击很快出现在国际开发者社区，而没有局限于单一国家的舆论场。</p>
 <p>技术社区对这种限制的不满，在于其赖以发展的技术交流和研发协作机制，正在被商业利益、安全政策与地缘政治不断切割。</p>
-<h2 id="六、开源社区的反击：MIT-+-NO-CLAUDE"><a href="#六、开源社区的反击：MIT-+-NO-CLAUDE" class="headerlink" title="六、开源社区的反击：MIT + NO CLAUDE"></a>六、开源社区的反击：MIT + NO CLAUDE</h2>
+<h2 id="六、开源社区的反击：MIT-+-NO-CLAUDE"><a href="#%E5%85%AD%E3%80%81%E5%BC%80%E6%BA%90%E7%A4%BE%E5%8C%BA%E7%9A%84%E5%8F%8D%E5%87%BB%EF%BC%9AMIT-+-NO-CLAUDE" class="headerlink" title="六、开源社区的反击：MIT + NO CLAUDE"></a>六、开源社区的反击：MIT + NO CLAUDE</h2>
+
 <p>12 月 19 日，MITNC-1.0 出现在 GitHub 上。</p>
 <p>其设计逻辑非常直接：其他用户依然能够获得类似 MIT 的宽松许可，但 Anthropic 被排除在授权对象之外。</p>
 <p>限制覆盖代码、研究成果、文档、数据集和模型权重等内容，也明确涉及模型训练、评估及数据采集等用途。</p>
@@ -408,7 +407,8 @@
 <p>过去的开源生态中，大量个人和组织公开代码、技术文档、研究成果和数据。这些公共知识资源也是现代 AI 技术发展的重要基础。</p>
 <p>这些内容的生产者中，有些人甚至没有从商业模型的成功中获得任何直接经济收益。</p>
 <p>当 AI 企业从开放的技术生态中受益，却开始限制外部研究者获得同等的技术发展机会时，开发者重新审视自己的授权方式，并不令人意外。</p>
-<h2 id="七、MITNC-真的能改变什么"><a href="#七、MITNC-真的能改变什么" class="headerlink" title="七、MITNC 真的能改变什么？"></a>七、MITNC 真的能改变什么？</h2>
+<h2 id="七、MITNC-真的能改变什么"><a href="#%E4%B8%83%E3%80%81MITNC-%E7%9C%9F%E7%9A%84%E8%83%BD%E6%94%B9%E5%8F%98%E4%BB%80%E4%B9%88" class="headerlink" title="七、MITNC 真的能改变什么？"></a>七、MITNC 真的能改变什么？</h2>
+
 <p>必须承认，MITNC 存在非常明显的局限性。</p>
 <p>首先，严格按照 Open Source Initiative 的开源定义，MITNC 已经属于具有特定对象限制的 Source-available 许可。它对特定企业施加排除性条款，因此不符合传统意义上的开源定义。</p>
 <p>其次，许可证的法律效力需要通过现有法律体系和司法实践实现。它既无法自动阻止数据爬取，也无法直接证明某份代码或文章是否进入了一家公司的模型训练数据。</p>
@@ -420,7 +420,8 @@
 <p>开发者需要花费更多时间审核依赖，企业需要承担更多的合规成本，原本开放的技术交流也会进一步碎片化。</p>
 <p>这种趋势未必是开源社区希望看到的结果。</p>
 <p>但 MITNC 真正的意义，或许正在于它提醒了 AI 企业：公共知识资源的持续开放，并非理所当然。</p>
-<h2 id="八、为什么我也修改了自己的许可证"><a href="#八、为什么我也修改了自己的许可证" class="headerlink" title="八、为什么我也修改了自己的许可证？"></a>八、为什么我也修改了自己的许可证？</h2>
+<h2 id="八、为什么我也修改了自己的许可证"><a href="#%E5%85%AB%E3%80%81%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E4%B9%9F%E4%BF%AE%E6%94%B9%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E8%AE%B8%E5%8F%AF%E8%AF%81" class="headerlink" title="八、为什么我也修改了自己的许可证？"></a>八、为什么我也修改了自己的许可证？</h2>
+
 <p>我并不认为自己的几个项目和这个 Blog 能够给 Anthropic 造成什么实质性的损失。</p>
 <p>选择 MITNC-1.0 更多是一种立场表达。</p>
 <p>我支持人工智能发展，也支持针对真实风险实施必要的安全措施。但我对于由少数商业企业垄断技术发展的决定权，始终持警惕态度。</p>
@@ -431,26 +432,60 @@
 <hr>
 <p><strong>参考资料</strong></p>
 <ul>
-<li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Anthropic：Expanding our safeguards on AI research</a></li>
-<li><a href="https://github.com/the-shop/mitnc" target="_blank" rel="noopener">MIT + NO CLAUDE License</a></li>
-<li><a href="https://github.com/the-shop/mitnc/blob/main/LICENSE" target="_blank" rel="noopener">MITNC-1.0 许可证全文</a></li>
-<li><a href="https://opensource.org/osd" target="_blank" rel="noopener">Open Source Initiative：The Open Source Definition</a></li>
-<li><a href="https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/" target="_blank" rel="noopener">Reuters：Anthropic expands Claude safeguards on AI research</a></li>
-<li><a href="https://www.legislation.gov.uk/eudr/2019/790/article/4" target="_blank" rel="noopener">欧盟数字单一市场版权指令（EU）2019/790</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic：Expanding our safeguards on AI research</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/the-shop/mitnc">MIT + NO CLAUDE License</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/the-shop/mitnc/blob/main/LICENSE">MITNC-1.0 许可证全文</a></li>
+<li><a target="_blank" rel="noopener" href="https://opensource.org/osd">Open Source Initiative：The Open Source Definition</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/">Reuters：Anthropic expands Claude safeguards on AI research</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.legislation.gov.uk/eudr/2019/790/article/4">欧盟数字单一市场版权指令（EU）2019&#x2F;790</a></li>
 </ul>
+
+                
               </div>
             
             <hr/>
             <div>
               <div class="post-metas my-3">
-    <div class="post-meta mr-3 d-flex align-items-center"><i class="iconfont icon-category"></i><span class="category-chains"><span class="category-chain"><a href="/categories/%E6%9D%82%E8%B0%88/" class="category-chain-item">杂谈</a></span></span></div>
-    <div class="post-meta"><i class="iconfont icon-tags"></i>
-        <a href="/tags/AI/" class="print-no-link">#AI</a>
-        <a href="/tags/%E5%BC%80%E6%BA%90/" class="print-no-link">#开源</a>
-        <a href="/tags/Anthropic/" class="print-no-link">#Anthropic</a>
-        <a href="/tags/MITNC/" class="print-no-link">#MITNC</a>
+  
+    <div class="post-meta mr-3 d-flex align-items-center">
+      <i class="iconfont icon-category"></i>
+      
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/%E6%9D%82%E8%B0%88/" class="category-chain-item">杂谈</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
     </div>
+  
+  
+    <div class="post-meta">
+      <i class="iconfont icon-tags"></i>
+      
+        <a href="/tags/%E5%BC%80%E6%BA%90/" class="print-no-link">#开源</a>
+      
+        <a href="/tags/AI/" class="print-no-link">#AI</a>
+      
+        <a href="/tags/Anthropic/" class="print-no-link">#Anthropic</a>
+      
+        <a href="/tags/MITNC/" class="print-no-link">#MITNC</a>
+      
+    </div>
+  
 </div>
+
+
+              
 
   <div class="license-box my-3">
     <div class="license-title">
@@ -470,15 +505,13 @@
           <div>2026年12月23日</div>
         </div>
       
-      
-      
-        <div class="license-meta-item">
-          <div>许可协议</div>
-          <div>
-            <a href="/license/" rel="license">MITNC-1.0（原创内容）</a><br><small>仅适用于本文作者享有版权的原创内容；转载、摘录及第三方素材沿用原权利，既有授权继续有效。</small>
-          </div>
+      <div class="license-meta-item">
+        <div>许可协议</div>
+        <div>
+          <a href="/license/" rel="license">MITNC-1.0（原创内容）</a><br>
+          <small>仅适用于本文作者享有版权的原创内容；转载、摘录及第三方素材沿用原权利，既有授权继续有效。</small>
         </div>
-      
+      </div>
     </div>
     <div class="license-icon iconfont"></div>
   </div>
@@ -488,10 +521,24 @@
               
                 <div class="post-prevnext my-3">
                   <article class="post-prev col-6">
-                    <a href="/2026/12/23/20261223-ai-compute-divide/" title="技术普惠的另一面：当智能被定价，算力被配给"><i class="iconfont icon-arrowleft"></i><span class="hidden-mobile">技术普惠的另一面：当智能被定价，算力被配给</span><span class="visible-mobile">上一篇</span></a>
+                    
+                    
+                      <a href="/2026/12/23/20261223-ai-compute-divide/" title="技术普惠的另一面：当智能被定价，算力被配给">
+                        <i class="iconfont icon-arrowleft"></i>
+                        <span class="hidden-mobile">技术普惠的另一面：当智能被定价，算力被配给</span>
+                        <span class="visible-mobile">上一篇</span>
+                      </a>
+                    
                   </article>
                   <article class="post-next col-6">
-                    <a href="/2026/10/03/20261003-head-unit-firmware-root-persistence/" title="量产车机里的调试后门：从固件逆向到 Root 持久化"><span class="hidden-mobile">量产车机里的调试后门：从固件逆向到 Root 持久化</span><span class="visible-mobile">下一篇</span><i class="iconfont icon-arrowright"></i></a>
+                    
+                    
+                      <a href="/2026/10/03/20261003-head-unit-firmware-root-persistence/" title="量产车机里的调试后门：从固件逆向到 Root 持久化">
+                        <span class="hidden-mobile">量产车机里的调试后门：从固件逆向到 Root 持久化</span>
+                        <span class="visible-mobile">下一篇</span>
+                        <i class="iconfont icon-arrowright"></i>
+                      </a>
+                    
                   </article>
                 </div>
               

@@ -22,7 +22,7 @@
     <meta name="description" content="从 AI 服务付费分层、智能鸿沟与开放权重模型出发，讨论算力作为物理生产资料的集中控制风险，以及技术普惠的未来。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="技术普惠的另一面：当智能被定价，算力被配给">
-<meta property="og:url" content="https://15926.tech/2026/12/23/20261223-ai-compute-divide/">
+<meta property="og:url" content="https://15926.tech/2026/12/23/20261223-ai-compute-divide/index.html">
 <meta property="og:site_name" content="Caleb&#39;s Blog">
 <meta property="og:description" content="从 AI 服务付费分层、智能鸿沟与开放权重模型出发，讨论算力作为物理生产资料的集中控制风险，以及技术普惠的未来。">
 <meta property="og:locale" content="zh_CN">
@@ -78,7 +78,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"15926.tech","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"15926.tech","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml?v=40202e19a532","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -91,8 +91,6 @@
 
 
   
-<link rel="canonical" href="https://15926.tech/2026/12/23/20261223-ai-compute-divide/">
-<link rel="license" href="https://15926.tech/license/">
 <meta name="generator" content="Hexo 8.0.0"></head>
 
 
@@ -255,7 +253,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          4.7k 字
+          5.4k 字
         
       </span>
     
@@ -266,7 +264,7 @@
         
         
         
-          16 分钟
+          19 分钟
         
       </span>
     
@@ -316,13 +314,15 @@
             
             
               <div class="markdown-body">
-<p>在上一篇文章<a href="https://15926.tech/2026/12/23/20261223-anthropic-mitnc/">《安全、垄断与反击：当 Anthropic 开始限制 AI 研究》</a>中，我写道：</p>
-<blockquote><p>如果人工智能的发展最终使得知识的获取、研究和生产越来越依赖少数企业的许可，那么我们正在进入的技术时代，与最初技术普惠的愿景就存在了根本性的偏差。</p></blockquote>
+                
+                <p>在上一篇文章<a href="https://15926.tech/2026/12/23/20261223-anthropic-mitnc/">《安全、垄断与反击：当 Anthropic 开始限制 AI 研究》</a>中，我写道：</p>
+<blockquote>
+<p>如果人工智能的发展最终使得知识的获取、研究和生产越来越依赖少数企业的许可，那么我们正在进入的技术时代，与最初技术普惠的愿景就存在了根本性的偏差。</p>
+</blockquote>
 <p>Anthropic 的行为只是一个切入点。我真正担忧的，是整个人工智能产业正在逐渐形成的一种社会结构。</p>
 <p>当智能可以被量化、定价、交易和集中控制时，人类是否正在创造一种全新的阶层分化机制？</p>
 <p>这种趋势已经初现端倪。</p>
-<h2 id="一、金钱正在购买更高水平的智能"><a href="#一、金钱正在购买更高水平的智能" class="headerlink" title="一、金钱正在购买更高水平的智能"></a>一、金钱正在购买更高水平的智能</h2>
-<p>在生成式人工智能发展的早期，我们曾经对这项技术寄予一种近乎理想主义的期待：让普通人以极低的成本获得专业知识、研究能力和技术生产力。</p>
+<h2 id="一、金钱正在购买更高水平的智能"><a href="#一、金钱正在购买更高水平的智能" class="headerlink" title="一、金钱正在购买更高水平的智能"></a>一、金钱正在购买更高水平的智能</h2><p>在生成式人工智能发展的早期，我们曾经对这项技术寄予一种近乎理想主义的期待：让普通人以极低的成本获得专业知识、研究能力和技术生产力。</p>
 <p>从某种程度上来说，这一愿景已经实现。</p>
 <p>一个普通人可以借助 AI 学习编程、研究科学问题、开发软件，甚至独立完成过去需要整个团队参与的工作。</p>
 <p>但与此同时，另一种现象正在变得越来越明显。</p>
@@ -333,7 +333,8 @@
 <p>但 AI 与传统消费品存在一个重要区别。</p>
 <p><strong>购买人工智能服务，在越来越多的场景下，实际上是在购买知识生产能力、认知辅助能力和解决问题的能力。</strong></p>
 <p>当一个人每月能够投入数千美元使用最先进的人工智能，而另一个人只能依赖免费额度时，两者之间的差距已经从消费能力延伸到了生产力本身。</p>
-<h2 id="二、一种新的阶层分化智能鸿沟"><a href="#二、一种新的阶层分化智能鸿沟" class="headerlink" title="二、一种新的阶层分化：智能鸿沟"></a>二、一种新的阶层分化：智能鸿沟</h2>
+<h2 id="二、一种新的阶层分化智能鸿沟"><a href="#%E4%BA%8C%E3%80%81%E4%B8%80%E7%A7%8D%E6%96%B0%E7%9A%84%E9%98%B6%E5%B1%82%E5%88%86%E5%8C%96%E6%99%BA%E8%83%BD%E9%B8%BF%E6%B2%9F" class="headerlink" title="二、一种新的阶层分化：智能鸿沟"></a>二、一种新的阶层分化：智能鸿沟</h2>
+
 <p>互联网时代曾经存在所谓的数字鸿沟（Digital Divide）。</p>
 <p>人们由于经济条件、教育水平、地理位置以及基础设施的差异，获得信息和使用数字技术的能力存在显著差别。</p>
 <p>AI 时代的鸿沟将更加复杂。</p>
@@ -349,7 +350,8 @@
 <p>这个反馈循环具备极强的自我强化能力。</p>
 <p>未来社会中，人与人之间的竞争，除了教育、经验、地理位置和传统资本之外，还将取决于每个人能够调动多少人工智能资源。</p>
 <p>届时，智能鸿沟将成为经济不平等的重要组成部分。</p>
-<h2 id="三、技术进步能够消除这种差距吗"><a href="#三、技术进步能够消除这种差距吗" class="headerlink" title="三、技术进步能够消除这种差距吗？"></a>三、技术进步能够消除这种差距吗？</h2>
+<h2 id="三、技术进步能够消除这种差距吗"><a href="#%E4%B8%89%E3%80%81%E6%8A%80%E6%9C%AF%E8%BF%9B%E6%AD%A5%E8%83%BD%E5%A4%9F%E6%B6%88%E9%99%A4%E8%BF%99%E7%A7%8D%E5%B7%AE%E8%B7%9D%E5%90%97" class="headerlink" title="三、技术进步能够消除这种差距吗？"></a>三、技术进步能够消除这种差距吗？</h2>
+
 <p>一种乐观的观点认为，随着模型不断发展，今天昂贵的能力终将以极低的成本向所有人开放。</p>
 <p>这一观点具有充分的现实依据。</p>
 <p>斯坦福大学《2025 AI Index Report》指出，达到 GPT-3.5 相近基准测试表现的模型，其推理成本在 2022 年至 2024 年间下降了超过 280 倍。</p>
@@ -362,7 +364,8 @@
 <p>一家企业能够提前一年获得某种关键研发能力，就能够提前完成产品开发、积累技术经验、建立市场优势，并利用这些成果继续扩大领先地位。</p>
 <p>模型成本持续下降与前沿能力持续集中，这两种现象完全可以同时发生。</p>
 <p>整个社会的绝对生产力不断提高，相对差距却依然存在，甚至进一步扩大。</p>
-<h2 id="四、闭源与开源智能的所有权"><a href="#四、闭源与开源智能的所有权" class="headerlink" title="四、闭源与开源：智能的所有权"></a>四、闭源与开源：智能的所有权</h2>
+<h2 id="四、闭源与开源智能的所有权"><a href="#%E5%9B%9B%E3%80%81%E9%97%AD%E6%BA%90%E4%B8%8E%E5%BC%80%E6%BA%90%E6%99%BA%E8%83%BD%E7%9A%84%E6%89%80%E6%9C%89%E6%9D%83" class="headerlink" title="四、闭源与开源：智能的所有权"></a>四、闭源与开源：智能的所有权</h2>
+
 <p>在这样的背景下，开源 AI 的意义远远超过了降低模型使用成本。</p>
 <p>对于闭源模型而言，用户购买的是一种服务。</p>
 <p>模型运行在哪台服务器上，具有何种能力，是否继续提供，是否受到新增限制，以及服务价格如何调整，最终都取决于供应商。</p>
@@ -376,7 +379,8 @@
 <p>DeepSeek-R1 等模型的开放发布，以及 OpenAI 发布 gpt-oss 系列模型，都说明强大的人工智能能力并非只能通过商业服务进行分配。</p>
 <p>我认为，开放模型在未来还将承担一种更重要的社会功能：成为商业 AI 平台之外的独立技术基础设施。</p>
 <p>开放模型的存在能够约束商业平台的定价权，降低服务迁移成本，为独立研究提供基础，并使整个行业具备一定程度的技术冗余。</p>
-<h2 id="五、为什么有人开始囤积开源模型"><a href="#五、为什么有人开始囤积开源模型" class="headerlink" title="五、为什么有人开始囤积开源模型？"></a>五、为什么有人开始囤积开源模型？</h2>
+<h2 id="五、为什么有人开始囤积开源模型"><a href="#%E4%BA%94%E3%80%81%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E4%BA%BA%E5%BC%80%E5%A7%8B%E5%9B%A4%E7%A7%AF%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B" class="headerlink" title="五、为什么有人开始囤积开源模型？"></a>五、为什么有人开始囤积开源模型？</h2>
+
 <p>在 AI 开发者社区的一些讨论中，经常可以看到类似的玩笑：</p>
 <p>趁现在还能下载，提前保存几份优秀的开放模型，说不定未来这些模型就不再允许自由获取了。</p>
 <p>这种带有末日生存主义色彩的玩笑，在今天听起来多少有些夸张，但其背后隐含的担忧值得认真对待。</p>
@@ -389,8 +393,7 @@
 <p>开发者希望保存的是一种独立使用技术的能力，以及在商业平台发生变化时继续开展工作的选择权。</p>
 <p>然而，这种想法仍然忽略了一个更加重要的问题。</p>
 <p><strong>我们能够轻易复制一个模型，却无法同样轻易地复制运行这个模型所需要的算力。</strong></p>
-<h2 id="六、算力才是-AI-世界中最具有物理属性的资源"><a href="#六、算力才是-AI-世界中最具有物理属性的资源" class="headerlink" title="六、算力才是 AI 世界中最具有物理属性的资源"></a>六、算力才是 AI 世界中最具有物理属性的资源</h2>
-<p>由于长期从事服务器、存储和数据中心相关工作，我对于 AI 背后的基础设施具有更加直观的认识。</p>
+<h2 id="六、算力才是-AI-世界中最具有物理属性的资源"><a href="#六、算力才是-AI-世界中最具有物理属性的资源" class="headerlink" title="六、算力才是 AI 世界中最具有物理属性的资源"></a>六、算力才是 AI 世界中最具有物理属性的资源</h2><p>由于长期从事服务器、存储和数据中心相关工作，我对于 AI 背后的基础设施具有更加直观的认识。</p>
 <p>一个大语言模型，从数字文件的角度来看，只是一组需要存储的模型参数及相关数据。</p>
 <p>但从实际运行的角度来看，它依赖一整套工业体系。</p>
 <p>高性能 GPU、HBM 显存、高速互联网络、服务器架构、存储系统、电力供应、散热系统，以及能够支撑这些设备持续运行的数据中心。</p>
@@ -404,7 +407,8 @@
 <p>软件可以复制，GPU 必须制造。</p>
 <p>模型权重可以在多个国家之间分布式保存，而一座拥有数万张 GPU 的数据中心，却始终需要占用现实空间，持续消耗能源，并依赖更加复杂的供应链。</p>
 <p>这种物理属性决定了算力具有高度集中和被控制的潜力。</p>
-<h2 id="七、拥有模型不代表拥有智能"><a href="#七、拥有模型不代表拥有智能" class="headerlink" title="七、拥有模型，不代表拥有智能"></a>七、拥有模型，不代表拥有智能</h2>
+<h2 id="七、拥有模型不代表拥有智能"><a href="#%E4%B8%83%E3%80%81%E6%8B%A5%E6%9C%89%E6%A8%A1%E5%9E%8B%E4%B8%8D%E4%BB%A3%E8%A1%A8%E6%8B%A5%E6%9C%89%E6%99%BA%E8%83%BD" class="headerlink" title="七、拥有模型，不代表拥有智能"></a>七、拥有模型，不代表拥有智能</h2>
+
 <p>假设我们真的进入了一个对人工智能实施高度管制的未来。</p>
 <p>你在自己的硬盘中保存了一份性能优秀的大语言模型，拥有合法使用和修改它的权利，却缺少足够的硬件资源进行高效推理。</p>
 <p>模型依然存在，但其大部分应用价值将难以发挥。</p>
@@ -418,8 +422,7 @@
 <p>倘若未来高性能 GPU 和大规模算力资源也形成严格的准入体系，那么即使模型权重依然保持开放，普通开发者也将受到来自基础设施层的限制。</p>
 <p>对 AI 的控制，从软件层延伸到了硬件层。</p>
 <p>这才是我认为更值得警惕的地方。</p>
-<h2 id="八、一个看似普惠的技术乌托邦"><a href="#八、一个看似普惠的技术乌托邦" class="headerlink" title="八、一个看似普惠的技术乌托邦"></a>八、一个看似普惠的技术乌托邦</h2>
-<p>我们可以进一步进行一个思想实验。</p>
+<h2 id="八、一个看似普惠的技术乌托邦"><a href="#八、一个看似普惠的技术乌托邦" class="headerlink" title="八、一个看似普惠的技术乌托邦"></a>八、一个看似普惠的技术乌托邦</h2><p>我们可以进一步进行一个思想实验。</p>
 <p>在未来的某个社会中，人工智能已经渗透到教育、科研、医疗、工业生产、软件开发以及日常生活的各个领域。</p>
 <p>每个人都可以免费获得基础人工智能服务。</p>
 <p>普通人能够使用 AI 助手解决日常问题，企业可以使用更加先进的 AI 系统开展商业活动，而少数掌握大量算力资源的机构，则拥有持续运行的自主研究系统。</p>
@@ -431,8 +434,7 @@
 <p>只要前沿模型所需的算力规模持续增长，而算力的获取受到经济能力、供应链和准入规则的限制，整个技术体系就会自然形成不同层级。</p>
 <p>表面上的技术普惠，完全可以与深层次的生产资料集中共存。</p>
 <p>在这种以技术乌托邦为愿景的社会中，智能最终将成为一种按照财富、组织地位和资源获取能力进行分配的生产要素。</p>
-<h2 id="九、开放模型与开放算力必须共同发展"><a href="#九、开放模型与开放算力必须共同发展" class="headerlink" title="九、开放模型与开放算力必须共同发展"></a>九、开放模型与开放算力必须共同发展</h2>
-<p>我并不认为这种未来已经注定。</p>
+<h2 id="九、开放模型与开放算力必须共同发展"><a href="#九、开放模型与开放算力必须共同发展" class="headerlink" title="九、开放模型与开放算力必须共同发展"></a>九、开放模型与开放算力必须共同发展</h2><p>我并不认为这种未来已经注定。</p>
 <p>算法效率正在提高，模型量化技术正在进步，消费级硬件的能力也在不断发展。小型模型通过专业化训练，已经能够在不少特定任务中发挥相当出色的作用。</p>
 <p>开源推理框架、异构计算、边缘计算和分布式计算，都有助于降低对集中式基础设施的依赖。</p>
 <p>但如果我们真正希望人工智能成为一种普惠技术，就需要同时关注模型开放与算力可及性。</p>
@@ -448,28 +450,60 @@
 <p>人工智能正在创造远超以往的计算价值，但它也在推动计算资源重新向大型机构集中。</p>
 <p>我希望未来的个人依然能够像今天拥有一台计算机一样，拥有属于自己的智能系统，并以自己的意志决定如何研究和使用它。</p>
 <p>如果有一天，我们已经能够自由保存人类所创造的最优秀的人工智能模型，却必须向少数机构申请运行这些模型所需的算力，那么，在通往技术普惠的道路上，我们究竟走了多远？</p>
-<h3 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h3>
-<ul>
-<li>Stanford HAI：<a href="https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development" target="_blank" rel="noopener">2025 AI Index Report — Research and Development</a></li>
-<li>Stanford HAI：<a href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener">2026 AI Index Report</a></li>
-<li>Open Source Initiative：<a href="https://opensource.org/ai/open-source-ai-definition" target="_blank" rel="noopener">The Open Source AI Definition</a></li>
-<li>DeepSeek：<a href="https://github.com/deepseek-ai/DeepSeek-R1" target="_blank" rel="noopener">DeepSeek-R1</a></li>
-<li>OpenAI：<a href="https://openai.com/index/introducing-gpt-oss/" target="_blank" rel="noopener">Introducing gpt-oss</a></li>
-<li>美国商务部 BIS：<a href="https://www.bis.gov/node/20219" target="_blank" rel="noopener">2023 年先进计算半导体及超级计算相关出口管制公告</a></li>
-<li>国际能源署：<a href="https://www.iea.org/reports/energy-and-ai" target="_blank" rel="noopener">Energy and AI</a></li>
+<h3 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h3><ul>
+<li>Stanford HAI：<a target="_blank" rel="noopener" href="https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development">2025 AI Index Report — Research and Development</a></li>
+<li>Stanford HAI：<a target="_blank" rel="noopener" href="https://hai.stanford.edu/ai-index/2026-ai-index-report">2026 AI Index Report</a></li>
+<li>Open Source Initiative：<a target="_blank" rel="noopener" href="https://opensource.org/ai/open-source-ai-definition">The Open Source AI Definition</a></li>
+<li>DeepSeek：<a target="_blank" rel="noopener" href="https://github.com/deepseek-ai/DeepSeek-R1">DeepSeek-R1</a></li>
+<li>OpenAI：<a target="_blank" rel="noopener" href="https://openai.com/index/introducing-gpt-oss/">Introducing gpt-oss</a></li>
+<li>美国商务部 BIS：<a target="_blank" rel="noopener" href="https://www.bis.gov/node/20219">2023 年先进计算半导体及超级计算相关出口管制公告</a></li>
+<li>国际能源署：<a target="_blank" rel="noopener" href="https://www.iea.org/reports/energy-and-ai">Energy and AI</a></li>
 </ul>
+
+                
               </div>
             
             <hr/>
             <div>
               <div class="post-metas my-3">
-    <div class="post-meta mr-3 d-flex align-items-center"><i class="iconfont icon-category"></i><span class="category-chains"><span class="category-chain"><a href="/categories/%E6%9D%82%E8%B0%88/" class="category-chain-item">杂谈</a></span></span></div>
-    <div class="post-meta"><i class="iconfont icon-tags"></i>
-        <a href="/tags/AI/" class="print-no-link">#AI</a>
-        <a href="/tags/%E5%BC%80%E6%BA%90/" class="print-no-link">#开源</a>
-        <a href="/tags/%E7%AE%97%E5%8A%9B/" class="print-no-link">#算力</a>
+  
+    <div class="post-meta mr-3 d-flex align-items-center">
+      <i class="iconfont icon-category"></i>
+      
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/%E6%9D%82%E8%B0%88/" class="category-chain-item">杂谈</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
     </div>
+  
+  
+    <div class="post-meta">
+      <i class="iconfont icon-tags"></i>
+      
+        <a href="/tags/%E5%BC%80%E6%BA%90/" class="print-no-link">#开源</a>
+      
+        <a href="/tags/AI/" class="print-no-link">#AI</a>
+      
+        <a href="/tags/%E7%AE%97%E5%8A%9B/" class="print-no-link">#算力</a>
+      
+    </div>
+  
 </div>
+
+
+              
 
   <div class="license-box my-3">
     <div class="license-title">
@@ -489,15 +523,13 @@
           <div>2026年12月23日</div>
         </div>
       
-      
-      
-        <div class="license-meta-item">
-          <div>许可协议</div>
-          <div>
-            <a href="/license/" rel="license">MITNC-1.0（原创内容）</a><br><small>仅适用于本文作者享有版权的原创内容；转载、摘录及第三方素材沿用原权利，既有授权继续有效。</small>
-          </div>
+      <div class="license-meta-item">
+        <div>许可协议</div>
+        <div>
+          <a href="/license/" rel="license">MITNC-1.0（原创内容）</a><br>
+          <small>仅适用于本文作者享有版权的原创内容；转载、摘录及第三方素材沿用原权利，既有授权继续有效。</small>
         </div>
-      
+      </div>
     </div>
     <div class="license-icon iconfont"></div>
   </div>
@@ -506,9 +538,19 @@
 
               
                 <div class="post-prevnext my-3">
-                  <article class="post-prev col-6"></article>
+                  <article class="post-prev col-6">
+                    
+                    
+                  </article>
                   <article class="post-next col-6">
-                    <a href="/2026/12/23/20261223-anthropic-mitnc/" title="安全、垄断与反击：当 Anthropic 开始限制 AI 研究"><span class="hidden-mobile">安全、垄断与反击：当 Anthropic 开始限制 AI 研究</span><span class="visible-mobile">下一篇</span><i class="iconfont icon-arrowright"></i></a>
+                    
+                    
+                      <a href="/2026/12/23/20261223-anthropic-mitnc/" title="安全、垄断与反击：当 Anthropic 开始限制 AI 研究">
+                        <span class="hidden-mobile">安全、垄断与反击：当 Anthropic 开始限制 AI 研究</span>
+                        <span class="visible-mobile">下一篇</span>
+                        <i class="iconfont icon-arrowright"></i>
+                      </a>
+                    
                   </article>
                 </div>
               
